@@ -27,4 +27,4 @@ curl "http://localhost:8080/api/products/search-qdsl?tags=eko,promocja"
 
 ## Kiedy skończysz
 
-`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`. Omówienie rozwiązania przedstawi prowadzący po zajęciach.
+`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`.

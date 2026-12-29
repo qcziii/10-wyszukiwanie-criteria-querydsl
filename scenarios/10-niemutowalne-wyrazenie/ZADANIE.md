@@ -27,4 +27,4 @@ curl "http://localhost:8080/api/products/search?priceFrom=1000&priceTo=2000"
 
 ## Kiedy skończysz
 
-`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`. Omówienie rozwiązania przedstawi prowadzący po zajęciach.
+`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`.

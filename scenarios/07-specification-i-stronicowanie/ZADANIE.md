@@ -27,4 +27,4 @@ curl -i "http://localhost:8080/api/products/search?size=5"    # 500
 
 ## Kiedy skończysz
 
-`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`. Omówienie rozwiązania przedstawi prowadzący po zajęciach.
+`check.sh` ma wypisać `WYNIK: wszystkie sprawdzenia przeszły`.
